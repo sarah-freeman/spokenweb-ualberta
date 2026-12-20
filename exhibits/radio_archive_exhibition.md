@@ -19,5 +19,4 @@ From March 25 - April 17 the Radio/Archive team staged a sound and visual exhibi
 </div>
 
 To learn more about the exhibit, take a look at the flip book we’ve created that captures the visual elements of our show.
-
-Exhibition Booklet.pdf
+<iframe src="https://archive.org/embed/exhibition-booklet" width="100%" height="700" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
